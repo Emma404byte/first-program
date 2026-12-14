@@ -1,9 +1,12 @@
 #include <iostream>
-
+#include <string>
 using namespace std;
-
 int main()
 {
-    cout << "software developer!" << endl;
-    return 0;
+string name;
+cout << "What is your name? ";
+cin >> name;
+cout << "Hello, " << name << "! Welcome to coding." << endl;
+
+return 0;
 }
